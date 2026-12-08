@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.OldRell" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <color name="ink">#FF15120F</color>
+    <color name="cream">#FFF2E8D5</color>
+    <color name="dim">#FF8A8072</color>
+    <color name="amber">#FFFF9A2E</color>
+</resources>

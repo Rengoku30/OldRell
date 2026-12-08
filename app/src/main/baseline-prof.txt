@@ -1,0 +1,8 @@
+# Baseline profile (roadmap F3): precompile the app's own code at install so the first
+# launch and the first shots don't run in the slow interpreter/JIT.
+HSPLcom/oldrell/cam/**->**(**)**
+Lcom/oldrell/cam/**;
+# CameraX startup path
+HSPLandroidx/camera/core/**->**(**)**
+HSPLandroidx/camera/camera2/**->**(**)**
+HSPLandroidx/camera/lifecycle/**->**(**)**
